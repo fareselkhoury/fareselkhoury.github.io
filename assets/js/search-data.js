@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
+        },{id: "nav-talks",
+          title: "talks",
+          description: "Talks, oral presentations, and posters.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/talks/";
+          },
         },{id: "nav-cv",
           title: "cv",
           description: "",
@@ -442,6 +449,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/liars_dice/";
+            },},{id: "projects-bilevel-least-squares-with-overparameterized-neural-networks",
+          title: 'Bilevel Least Squares with Overparameterized Neural Networks',
+          description: "NeurIPS 2026",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/obo/";
             },},{id: "projects-time-series-alignment",
           title: 'Time Series Alignment',
           description: "",
