@@ -2,49 +2,119 @@
   type: time_table
   contents:
     - title: PhD in Machine Learning
-      institution: <a href="https://team.inria.fr/thoth/">Inria THOTH</a>, Grenoble, France
-      year: 2024 - 2027
-    - title: "Master MVA: Mathematics, Computer Vision, Machine Learning"
-      institution: <a href="https://www.master-mva.com/">École Normale Supérieure Paris-Saclay</a>, Paris, France
+      institution: <a href="https://team.inria.fr/thoth/">Inria THOTH</a> – Université Grenoble Alpes, France
+      year: 2024 - Present
+      maindescription: >
+        Research topic: <em>Overparameterized Bilevel Optimization</em>.<br>
+        Supervisors: <a href="https://michaelarbel.github.io/">Michael Arbel</a> (Inria),
+        <a href="https://edouardpauwels.fr/">Edouard Pauwels</a> (TSE),
+        <a href="https://samuelvaiter.com/">Samuel Vaiter</a> (CNRS).
+    - title: Master in Mathematics, Computer Vision, and Machine Learning (MVA)
+      institution: <a href="https://www.master-mva.com/">École Normale Supérieure Paris-Saclay</a>, France
       year: 2022 - 2023
-    - title: Master in Fundamental and Applied Mathematics, with a focus on Statistics and Probability
-      institution: <a href="https://u-paris.fr/">Université Paris Cité</a>, Paris, France
+      maindescription: >
+        Main courses: Kernel Methods, Reinforcement Learning, Deep Learning, Generative Models,
+        Optimal Transport, Graphs in ML, Computational Statistics.<span class="cv-honors">Graduated with highest honors.</span>
+    - title: Master in Fundamental and Applied Mathematics
+      institution: <a href="https://u-paris.fr/">Université Paris Cité</a>, France
       year: 2021 - 2022
+      maindescription: Main focus on Probability and Statistics.<span class="cv-honors">Graduated with highest honors.</span>
     - title: Engineering Degree in Applied Mathematics and Computer Science
-      institution: <a href="https://ul.edu.lb/en">Lebanese University</a>, Beirut, Lebanon
+      institution: <a href="https://ul.edu.lb/en">Lebanese University</a>, Lebanon
       year: 2016 - 2021
-    - title: Bachelor of Science in Pure Mathematics
-      institution: <a href="https://ul.edu.lb/en">Lebanese University</a>, Beirut, Lebanon
+      maindescription: >
+        Main courses: Machine Learning, Information Theory, Statistics, Stochastic Calculus,
+        Optimization.<span class="cv-honors">Graduated with highest honors.</span>
+    - title: B.S. in Pure Mathematics
+      institution: <a href="https://ul.edu.lb/en">Lebanese University</a>, Lebanon
       year: 2016 - 2019
+      maindescription: >
+        Main courses: Real Analysis, Measure Theory, Functional Analysis, Topology, Probability Theory, Number Theory, Algebra.<span class="cv-honors">Graduated with highest honors.</span>
 
 - title: Research Experience
   type: time_table
   contents:
-    - title: Research Intern
-      institution: <a href="https://cmap.ip-paris.fr/">École Polytechnique</a>, Palaiseau, France
+    - title: PhD Thesis in Machine Learning
+      institution: <a href="https://team.inria.fr/thoth/">Inria THOTH</a>, France
+      year: 2024 - Present
+      description:
+        - Learning-theoretic guarantees for bilevel optimization in deep learning (NeurIPS 2026).
+        - Generalization guarantees for nonparametric bilevel optimization using kernel methods (NeurIPS 2025).
+        - Statistically efficient and robust gradient estimators for bilevel optimization (under review).
+        - Design of a bilevel optimization framework for LLM post-training (work in progress).
+    - title: Machine Learning R&D Engineer (6 months)
+      institution: BishopByte, Lebanon
+      year: 2024
+      description:
+        - Designed and implemented strategies for imperfect-information games, leveraging RL techniques.
+        - Built automated benchmarking tools to analyze behaviors of human players, RL agents, and LLMs.
+        - Developed ML models for client-specific use cases.
+    - title: Master's Thesis in Machine Learning (5 months)
+      institution: <a href="https://www.polytechnique.edu/">École Polytechnique</a>, France
       year: 2023
+      maindescription: Research on Federated Reinforcement Learning. Supervisor&#58; Alain Durmus.
       description:
-        - "Federated Reinforcement Learning: Methods and Advancement."
-    - title: Research Assistant
-      institution: <a href="https://lebcsr.org/">Beirut Research and Innovation Center</a>, Beirut, Lebanon
+        - Explored advanced methods in federated stochastic approximation and temporal-difference learning.
+        - Proposed new algorithms for both on-policy and off-policy settings under communication constraints.
+        - Established theoretical convergence guarantees, and derived sharp high-probability estimation error bounds in the presence of quantization and Markovian noise.
+    - title: Machine Learning Student Researcher
+      institution: <a href="https://lebcsr.org/">Beirut Research and Innovation Center</a>, Lebanon
       year: 2019 - 2021
+      maindescription: Supervisor&#58; Hassan Ghaziri (EPFL, Switzerland).
       description:
-        - Fuzzy Measures and Choquet Integrals for Explainable Artificial Intelligence.
-        - The Johnson-Lindenstrauss lemma and its applications in Machine Learning.
+        - "Engineering thesis: <em>Fuzzy Measures and Choquet Integrals for Explainable Artificial Intelligence</em>."
+        - Developed Choquet integral–based models for ensemble learning and decision-making, integrating Shapley and interaction indices for interpretability. Applied the framework to heart failure prediction, achieving state-of-the-art accuracy with enhanced explainability.
+        - Developed and implemented a novel machine learning algorithm based on the Johnson–Lindenstrauss lemma for dimensionality reduction, benchmarking its performance against PCA across diverse tasks.
 
-- title: Teaching Assistant
+- title: Honors and Awards
   type: time_table
   contents:
-    - title: Data Structures and Algorithms (60 hours)
-      institution: <a href="https://www.univ-grenoble-alpes.fr/">Université Grenoble Alpes</a>, Grenoble, France
-      year: 2024 - Present
+    - title: Top Reviewer, NeurIPS
+      maindescription: Sydney, Australia
+      year: 2026
+    - title: Travel Award, NeurIPS
+      maindescription: San Diego, USA
+      year: 2025
+    - title: MIEM Excellence Scholarship (2 years)
+      maindescription: Awarded by Université Paris Cité, France
+      year: 2021 - 2023
+    - title: Best Innovative Thesis Award at the Lebanese University
+      maindescription: Awarded by Murex, Lebanon
+      year: 2021
+    - title: First Place Award in the Lebanese Mathematics Competition
+      maindescription: Awarded by the Lebanese American University, Lebanon
+      year: 2019
 
-- title: Languages
+- title: Teaching
+  type: time_table
+  contents:
+    - title: Instructor, “Data Structures” (60 hours)
+      institution: <a href="https://www.univ-grenoble-alpes.fr/">Université Grenoble Alpes</a>, France
+      year: 2024 - 2026
+
+- title: Academic Service
+  type: time_table
+  contents:
+    - title: Reviewer, NeurIPS 2026
+      year: 2026
+
+- title: Scientific Formations
+  type: time_table
+  contents:
+    - title: PRAIRIE Artificial Intelligence Summer School
+      maindescription: Grenoble, France
+      year: 2025
+    - title: The University of Oxford Machine Learning Summer School
+      maindescription: Oxford, UK
+      year: 2025
+    - title: Bilevel Optimization Workshop
+      maindescription: Lyon, France
+      year: 2025
+
+- title: Languages and Technical Skills
   type: map
   contents:
-    - name: English
-      value: Fluent
-    - name: French
-      value: Fluent
-    - name: Arabic
-      value: Native Speaker
+    - name: Languages
+      value: English (fluent), French (fluent), Arabic (native)
+    - name: Technical Skills
+      value: Python, PyTorch, JAX, C++, Lean 4, MATLAB, SQL, Git, LaTeX
